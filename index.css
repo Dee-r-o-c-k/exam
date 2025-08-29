@@ -1,0 +1,200 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.main{
+    padding: 30px;
+    background-color: pink;
+    height: 100vh;
+}
+.wholemain{
+    background-color: white;
+}
+.main1{
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    height: 10vh;
+    padding: 20px;
+    border-bottom: thin solid grey;
+    
+}
+.eat img{
+    width: 15px;
+}
+.eat{
+    margin-right: -400px;
+}
+.eat2{
+    border: thin solid grey;
+    padding-block: 8px;
+    padding-right: 10px;
+    padding-left: 300px;
+    border-radius: 15px;
+    margin-right: -400px;
+}
+.meal div{
+    background-image: url(/image/6.png);
+    height: 20px;
+    width: 20px;
+    border-radius: 40px;
+}
+.meal{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.secondmain{
+    background-color: white;
+    height: 80vh;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+.rice img{
+    width: 40px;
+}
+.rice{
+    display: grid;
+    gap: 10px;
+}
+.mainrice{
+    padding: 20px;
+    padding-block: 10px;
+    border: thin solid grey;
+    width: 7%;
+    height: 73vh;
+    border-radius: 10px;
+    
+}
+.rice2 img{
+    width: 60px;
+}
+.rice2{
+   display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 120px;
+    
+}
+.range{
+    background-image: url(/image/15.png);
+    width: 100%;
+    height: 30vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: thin solid red;
+    display: flex;
+    padding: 20px;
+    padding-inline: 50px;
+    align-items: center;
+    gap: 250px;
+}
+.bread{
+    width: 100%;
+}
+.bread2{
+    background-image: url(/image/16.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    border: thick solid black;
+}
+.bread3{
+    font-size: 20px;
+    width: 30%;
+    text-align: center;
+    color: white;
+    text-shadow: 2.5px 2.5px rgb(190, 39, 64);
+}
+.joe{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.joe img{
+    width: 28px;
+}
+.joe2{
+    display: flex;
+    justify-content: space-between;
+}
+.joe2 img{
+    width: 18px;
+    height: 18px;
+}
+.joe3{
+    border: thin solid rgb(195, 194, 194);
+    width: 100%;
+    padding: 5px;
+    padding-block: 15px;
+    box-shadow: 1px 1px rgb(167, 165, 165);
+}
+.joe4{
+    width: 20%;
+    padding-block: 10px;
+    height:  20vh;
+}
+.run{
+    display: flex;
+    justify-content: space-between;
+}
+.joel{
+    display: flex;
+    justify-content: space-between;
+}
+.joel img{
+    width: 50px;
+    height: 18px;
+}
+.job img{
+    width: 80px;
+    height: 40px;
+}
+.job{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.joet{
+    display: flex;
+    justify-content: space-between;
+}
+.joet img{
+    width: 80px;
+    height: 20px;
+}
+.john{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.john img{
+    width: 8px;
+    height: 5px;
+}
+.amala{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.efo{
+    width: 75%;
+}
+.efo2{
+    width: 20%;
+}
+.key{
+    display: flex;
+    justify-content: space-between;
+
+}
+.key img{
+   height: 10vh;
+   width: 18%;
+}
